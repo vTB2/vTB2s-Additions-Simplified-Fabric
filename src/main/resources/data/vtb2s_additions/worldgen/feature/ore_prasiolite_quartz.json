@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "minecraft:base_stone_overworld"
+      },
+      "state": "vtb2s_additions:prasiolite_quartz_ore"
+    }
+  ],
+  "size": 8,
+  "discard_chance_on_air_exposure": 0.05
+}
