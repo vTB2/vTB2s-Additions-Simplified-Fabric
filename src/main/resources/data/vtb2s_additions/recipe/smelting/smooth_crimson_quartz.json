@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": "vtb2s_additions:crimson_quartz_block",
+  "result": "vtb2s_additions:smooth_crimson_quartz",
+  "experience": 0.1,
+  "cookingtime": 200
+}

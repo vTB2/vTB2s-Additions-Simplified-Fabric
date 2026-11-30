@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:calcite"
+      },
+      "state": "vtb2s_additions:marble"
+    }
+  ],
+  "size": 50,
+  "discard_chance_on_air_exposure": 0
+}
