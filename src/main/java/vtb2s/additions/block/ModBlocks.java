@@ -382,11 +382,11 @@ public class ModBlocks {
     };
 
     private static Block registerStair(final BlockItemId id, final Block base, boolean fireproofItem) {
-        return register(id, (p) -> new StairBlock(base.defaultBlockState(), p), BlockBehaviour.Properties.ofFullCopy(base).isViewBlocking(NEAR_PLANE_INTERSECTS_OUTLINE), fireproofItem);
+        return register(id, (p) -> new StairBlock(base.defaultBlockState(), p), BlockBehaviour.Properties.ofFullCopy(base).isViewBlocking((BlockBehaviour.StatePredicate) NEAR_PLANE_INTERSECTS_OUTLINE), fireproofItem);
     }
 
     private static Block registerSlab(final BlockItemId id, final Block base, boolean fireproofItem) {
-        return register(id, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(base).isViewBlocking(NEAR_PLANE_INTERSECTS_OUTLINE), fireproofItem);
+        return register(id, SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(base).isViewBlocking((BlockBehaviour.StatePredicate) NEAR_PLANE_INTERSECTS_OUTLINE), fireproofItem);
     }
 
     private static Block registerWall(final BlockItemId id, final Block base, boolean fireproofItem) {
